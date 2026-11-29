@@ -1,47 +1,47 @@
 {
   "vehicleId": "96247b52-7db2-4b59-a62a-a3cbd7baf9b9",
-  "computedAt": "2026-11-29T13:57:09.317Z",
+  "computedAt": "2026-11-29T21:34:29.486Z",
   "cohort": {
-    "sameModelCount": 29,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 29
+    "sameModelCount": 31,
+    "sameYearCount": 5,
+    "refCohort": "model+year",
+    "refSize": 5
   },
-  "pricePercentile": 86,
+  "pricePercentile": 0,
   "pricePerKm": 18.3115338882283,
-  "pricePerKmPercentile": 86,
-  "kmPercentile": 10,
+  "pricePerKmPercentile": 40,
+  "kmPercentile": 40,
   "daysListed": 127,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "high",
+  "dealTag": "good",
   "bullets": [
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.high",
+      "tone": "good",
+      "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 14,
-        "n": 29,
-        "kind": "detail.cohort.refSize.kind.model"
+        "pct": 100,
+        "n": 5,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.pricey",
+      "tone": "mid",
+      "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 14,
+        "pct": 60,
         "ppkm": 18
       }
     },
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.lowKm",
+      "tone": "mid",
+      "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 90
+        "pct": 60
       }
     },
     {
@@ -62,14 +62,14 @@
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.high",
+    "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 29,
+      "refSize": 5,
       "year": "2024",
       "title": "Chery Tiggo 3"
     }

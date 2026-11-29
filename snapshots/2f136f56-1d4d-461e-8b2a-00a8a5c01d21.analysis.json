@@ -1,17 +1,17 @@
 {
   "vehicleId": "2f136f56-1d4d-461e-8b2a-00a8a5c01d21",
-  "computedAt": "2026-11-29T13:57:13.012Z",
+  "computedAt": "2026-11-29T21:34:31.921Z",
   "cohort": {
-    "sameModelCount": 22,
-    "sameYearCount": 12,
+    "sameModelCount": 23,
+    "sameYearCount": 13,
     "refCohort": "model+year",
-    "refSize": 12
+    "refSize": 13
   },
-  "pricePercentile": 58,
+  "pricePercentile": 54,
   "pricePerKm": 10.502647850655306,
-  "pricePerKmPercentile": 50,
-  "kmPercentile": 42,
-  "daysListed": 1,
+  "pricePerKmPercentile": 46,
+  "kmPercentile": 38,
+  "daysListed": 2,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 42,
-        "n": 12,
+        "pct": 46,
+        "n": 13,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 50,
+        "pct": 54,
         "ppkm": 11
       }
     },
@@ -41,29 +41,24 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 58
+        "pct": 62
       }
     },
     {
       "tone": "neutral",
       "pipKey": "bullet.pip.cold",
       "textKey": "bullet.auctionCold"
-    },
-    {
-      "tone": "good",
-      "pipKey": "bullet.pip.fresh",
-      "textKey": "bullet.listedFresh"
     }
   ],
   "summary": {
     "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
-    "ageSuffixKey": "summary.suffix.ageFresh",
+    "ageSuffixKey": null,
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 12,
+      "refSize": 13,
       "year": "2022",
       "title": "Suzuki Swift"
     }

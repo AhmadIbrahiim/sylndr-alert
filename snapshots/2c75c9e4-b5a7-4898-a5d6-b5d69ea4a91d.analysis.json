@@ -1,29 +1,29 @@
 {
   "vehicleId": "2c75c9e4-b5a7-4898-a5d6-b5d69ea4a91d",
-  "computedAt": "2026-11-29T13:57:09.717Z",
+  "computedAt": "2026-11-29T21:34:29.748Z",
   "cohort": {
-    "sameModelCount": 88,
-    "sameYearCount": 12,
+    "sameModelCount": 89,
+    "sameYearCount": 13,
     "refCohort": "model+year",
-    "refSize": 12
+    "refSize": 13
   },
-  "pricePercentile": 83,
+  "pricePercentile": 85,
   "pricePerKm": 14.485256078634247,
-  "pricePerKmPercentile": 75,
-  "kmPercentile": 25,
-  "daysListed": 124,
+  "pricePerKmPercentile": 77,
+  "kmPercentile": 23,
+  "daysListed": 125,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "fair",
+  "dealTag": "high",
   "bullets": [
     {
       "tone": "hot",
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 17,
-        "n": 12,
+        "pct": 15,
+        "n": 13,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 25,
+        "pct": 23,
         "ppkm": 14
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 75
+        "pct": 77
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 124
+        "n": 125
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 124
+        "n": 125
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.high",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 12,
+      "refSize": 13,
       "year": "2019",
       "title": "Peugeot 3008"
     }
