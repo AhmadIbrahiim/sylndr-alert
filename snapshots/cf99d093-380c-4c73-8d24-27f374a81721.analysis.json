@@ -1,17 +1,17 @@
 {
   "vehicleId": "cf99d093-380c-4c73-8d24-27f374a81721",
-  "computedAt": "2026-11-29T22:37:50.880Z",
+  "computedAt": "2026-11-30T16:32:41.944Z",
   "cohort": {
-    "sameModelCount": 97,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 97
+    "sameModelCount": 98,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
+    "refSize": 4
   },
-  "pricePercentile": 4,
+  "pricePercentile": 25,
   "pricePerKm": 3.788334335538184,
-  "pricePerKmPercentile": 18,
-  "kmPercentile": 68,
-  "daysListed": 207,
+  "pricePerKmPercentile": 25,
+  "kmPercentile": 25,
+  "daysListed": 208,
   "marginPct": 22.6984126984127,
   "marginTier": "mid",
   "auctionHeat": "warm",
@@ -22,9 +22,9 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 96,
-        "n": 97,
-        "kind": "detail.cohort.refSize.kind.model"
+        "pct": 75,
+        "n": 4,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 82,
+        "pct": 75,
         "ppkm": 4
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "good",
+      "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 32
+        "pct": 75
       }
     },
     {
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 207
+        "n": 208
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 207
+        "n": 208
       }
     }
   ],
   "summary": {
     "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 97,
+      "refSize": 4,
       "year": "2014",
       "title": "Nissan Qashqai"
     }

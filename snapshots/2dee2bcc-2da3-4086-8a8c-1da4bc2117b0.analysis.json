@@ -1,17 +1,17 @@
 {
   "vehicleId": "2dee2bcc-2da3-4086-8a8c-1da4bc2117b0",
-  "computedAt": "2026-11-29T22:37:46.395Z",
+  "computedAt": "2026-11-30T16:32:35.751Z",
   "cohort": {
-    "sameModelCount": 53,
+    "sameModelCount": 54,
     "sameYearCount": 3,
     "refCohort": "model",
-    "refSize": 53
+    "refSize": 54
   },
-  "pricePercentile": 79,
+  "pricePercentile": 80,
   "pricePerKm": 33.500327389563125,
-  "pricePerKmPercentile": 79,
-  "kmPercentile": 21,
-  "daysListed": 29,
+  "pricePerKmPercentile": 80,
+  "kmPercentile": 20,
+  "daysListed": 30,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 21,
-        "n": 53,
+        "pct": 20,
+        "n": 54,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 21,
+        "pct": 20,
         "ppkm": 34
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 79
+        "pct": 80
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 29
+        "n": 30
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 29
+        "n": 30
       }
     }
   ],
@@ -65,11 +65,11 @@
     "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
-    "ageSuffixKey": null,
+    "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 53,
+      "refSize": 54,
       "year": "2023",
       "title": "BMW X1"
     }

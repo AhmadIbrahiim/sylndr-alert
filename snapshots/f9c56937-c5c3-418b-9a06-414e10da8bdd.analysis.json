@@ -1,38 +1,38 @@
 {
   "vehicleId": "f9c56937-c5c3-418b-9a06-414e10da8bdd",
-  "computedAt": "2026-11-29T22:37:44.809Z",
+  "computedAt": "2026-11-30T16:32:44.350Z",
   "cohort": {
-    "sameModelCount": 23,
-    "sameYearCount": 12,
+    "sameModelCount": 25,
+    "sameYearCount": 14,
     "refCohort": "model+year",
-    "refSize": 12
+    "refSize": 14
   },
-  "pricePercentile": 67,
+  "pricePercentile": 71,
   "pricePerKm": 17.146282973621105,
-  "pricePerKmPercentile": 67,
-  "kmPercentile": 33,
-  "daysListed": 116,
+  "pricePerKmPercentile": 71,
+  "kmPercentile": 29,
+  "daysListed": 117,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
   "dealTag": "fair",
   "bullets": [
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.mid",
+      "tone": "hot",
+      "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 33,
-        "n": 12,
+        "pct": 29,
+        "n": 14,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 33,
+        "pct": 29,
         "ppkm": 17
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 67
+        "pct": 71
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 116
+        "n": 117
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 116
+        "n": 117
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 12,
+      "refSize": 14,
       "year": "2021",
       "title": "Skoda Octavia A8"
     }

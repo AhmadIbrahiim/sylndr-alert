@@ -1,47 +1,47 @@
 {
   "vehicleId": "59f9faf7-1968-4ef5-8676-96cced9b9f5d",
-  "computedAt": "2026-11-29T22:37:53.552Z",
+  "computedAt": "2026-11-30T16:32:35.345Z",
   "cohort": {
-    "sameModelCount": 53,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 53
+    "sameModelCount": 54,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
+    "refSize": 4
   },
-  "pricePercentile": 6,
+  "pricePercentile": 75,
   "pricePerKm": 6.727344677483182,
-  "pricePerKmPercentile": 17,
-  "kmPercentile": 60,
-  "daysListed": 207,
+  "pricePerKmPercentile": 75,
+  "kmPercentile": 0,
+  "daysListed": 208,
   "marginPct": 17.764705882352942,
   "marginTier": "mid",
   "auctionHeat": "hot",
-  "dealTag": "good",
+  "dealTag": "fair",
   "bullets": [
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.deal",
+      "tone": "hot",
+      "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 94,
-        "n": 53,
-        "kind": "detail.cohort.refSize.kind.model"
+        "pct": 25,
+        "n": 4,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 83,
+        "pct": 25,
         "ppkm": 7
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "good",
+      "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 40
+        "pct": 100
       }
     },
     {
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 207
+        "n": 208
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 207
+        "n": 208
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.good",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": null,
     "args": {
-      "refSize": 53,
+      "refSize": 4,
       "year": "2013",
       "title": "BMW X1"
     }

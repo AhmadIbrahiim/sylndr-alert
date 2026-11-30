@@ -1,30 +1,30 @@
 {
   "vehicleId": "3f1e7c8a-7918-4bd8-b8ae-2d5d2889772b",
-  "computedAt": "2026-11-29T22:37:50.786Z",
+  "computedAt": "2026-11-30T16:32:37.517Z",
   "cohort": {
-    "sameModelCount": 39,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 39
+    "sameModelCount": 42,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
+    "refSize": 4
   },
-  "pricePercentile": 87,
+  "pricePercentile": 75,
   "pricePerKm": 38.5395537525355,
-  "pricePerKmPercentile": 82,
-  "kmPercentile": 15,
+  "pricePerKmPercentile": 75,
+  "kmPercentile": 0,
   "daysListed": 116,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "high",
+  "dealTag": "fair",
   "bullets": [
     {
       "tone": "hot",
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 13,
-        "n": 39,
-        "kind": "detail.cohort.refSize.kind.model"
+        "pct": 25,
+        "n": 4,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 18,
+        "pct": 25,
         "ppkm": 39
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 85
+        "pct": 100
       }
     },
     {
@@ -62,14 +62,14 @@
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.high",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 39,
+      "refSize": 4,
       "year": "2024",
       "title": "Nissan Sentra"
     }
