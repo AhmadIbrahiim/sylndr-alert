@@ -1,17 +1,17 @@
 {
   "vehicleId": "84c0d657-03a3-4a78-9074-e07db63f1515",
-  "computedAt": "2026-12-01T06:39:22.222Z",
+  "computedAt": "2026-12-01T23:26:43.594Z",
   "cohort": {
-    "sameModelCount": 38,
-    "sameYearCount": 6,
+    "sameModelCount": 39,
+    "sameYearCount": 7,
     "refCohort": "model+year",
-    "refSize": 6
+    "refSize": 7
   },
-  "pricePercentile": 17,
+  "pricePercentile": 14,
   "pricePerKm": 6.766381766381766,
-  "pricePerKmPercentile": 17,
-  "kmPercentile": 67,
-  "daysListed": 197,
+  "pricePerKmPercentile": 14,
+  "kmPercentile": 71,
+  "daysListed": 198,
   "marginPct": 10.73684210526316,
   "marginTier": "low",
   "auctionHeat": "warm",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 83,
-        "n": 6,
+        "pct": 86,
+        "n": 7,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 83,
+        "pct": 86,
         "ppkm": 7
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 33
+        "pct": 29
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 197
+        "n": 198
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 197
+        "n": 198
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": "summary.suffix.marginLow",
     "args": {
-      "refSize": 6,
+      "refSize": 7,
       "year": "2019",
       "title": "Opel Grand Land"
     }

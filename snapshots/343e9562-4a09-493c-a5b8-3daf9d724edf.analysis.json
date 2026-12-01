@@ -1,29 +1,29 @@
 {
   "vehicleId": "343e9562-4a09-493c-a5b8-3daf9d724edf",
-  "computedAt": "2026-12-01T06:39:23.846Z",
+  "computedAt": "2026-12-01T23:26:44.758Z",
   "cohort": {
-    "sameModelCount": 27,
+    "sameModelCount": 28,
     "sameYearCount": 3,
     "refCohort": "model",
-    "refSize": 27
+    "refSize": 28
   },
-  "pricePercentile": 37,
+  "pricePercentile": 36,
   "pricePerKm": 5.763473053892215,
-  "pricePerKmPercentile": 33,
-  "kmPercentile": 70,
-  "daysListed": 232,
+  "pricePerKmPercentile": 32,
+  "kmPercentile": 71,
+  "daysListed": 233,
   "marginPct": 34.54545454545455,
   "marginTier": "high",
   "auctionHeat": "hot",
-  "dealTag": "fair",
+  "dealTag": "good",
   "bullets": [
     {
       "tone": "mid",
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 63,
-        "n": 27,
+        "pct": 64,
+        "n": 28,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 67,
+        "pct": 68,
         "ppkm": 6
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 30
+        "pct": 29
       }
     },
     {
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 232
+        "n": 233
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 232
+        "n": 233
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": "summary.suffix.marginHigh",
     "args": {
-      "refSize": 27,
+      "refSize": 28,
       "year": "2019",
       "title": "Opel Cross Land"
     }

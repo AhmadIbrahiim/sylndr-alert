@@ -1,17 +1,17 @@
 {
   "vehicleId": "4ea03b5c-f3bf-46b9-af62-5d685e5e9e0a",
-  "computedAt": "2026-12-01T06:39:24.109Z",
+  "computedAt": "2026-12-01T23:26:44.949Z",
   "cohort": {
-    "sameModelCount": 19,
-    "sameYearCount": 7,
+    "sameModelCount": 20,
+    "sameYearCount": 8,
     "refCohort": "model+year",
-    "refSize": 7
+    "refSize": 8
   },
-  "pricePercentile": 57,
+  "pricePercentile": 63,
   "pricePerKm": 4.209844559585492,
-  "pricePerKmPercentile": 14,
-  "kmPercentile": 71,
-  "daysListed": 117,
+  "pricePerKmPercentile": 25,
+  "kmPercentile": 63,
+  "daysListed": 118,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 43,
-        "n": 7,
+        "pct": 37,
+        "n": 8,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 86,
+        "pct": 75,
         "ppkm": 4
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.highKm",
+      "tone": "mid",
+      "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 29
+        "pct": 37
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 117
+        "n": 118
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 117
+        "n": 118
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 7,
+      "refSize": 8,
       "year": "2019",
       "title": "Renault Captur"
     }

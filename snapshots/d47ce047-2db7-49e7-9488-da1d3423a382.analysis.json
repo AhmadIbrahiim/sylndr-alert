@@ -1,29 +1,29 @@
 {
   "vehicleId": "d47ce047-2db7-49e7-9488-da1d3423a382",
-  "computedAt": "2026-12-01T06:39:29.504Z",
+  "computedAt": "2026-12-01T23:26:48.862Z",
   "cohort": {
-    "sameModelCount": 26,
+    "sameModelCount": 28,
     "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 26
+    "refSize": 28
   },
-  "pricePercentile": 77,
+  "pricePercentile": 79,
   "pricePerKm": 15.765307420314924,
-  "pricePerKmPercentile": 65,
-  "kmPercentile": 42,
-  "daysListed": 72,
+  "pricePerKmPercentile": 68,
+  "kmPercentile": 39,
+  "daysListed": 73,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "high",
+  "dealTag": "fair",
   "bullets": [
     {
       "tone": "hot",
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 23,
-        "n": 26,
+        "pct": 21,
+        "n": 28,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 35,
+        "pct": 32,
         "ppkm": 16
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 58
+        "pct": 61
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 72
+        "n": 73
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 72
+        "n": 73
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.high",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 26,
+      "refSize": 28,
       "year": "2020",
       "title": "Jeep Grand Cherokee"
     }

@@ -1,17 +1,17 @@
 {
   "vehicleId": "3fcd280b-0333-4cd6-9534-3c7e475b4296",
-  "computedAt": "2026-12-01T06:39:20.010Z",
+  "computedAt": "2026-12-01T23:26:42.034Z",
   "cohort": {
-    "sameModelCount": 26,
+    "sameModelCount": 27,
     "sameYearCount": 1,
     "refCohort": "model",
-    "refSize": 26
+    "refSize": 27
   },
   "pricePercentile": 4,
   "pricePerKm": 5.579916022263865,
-  "pricePerKmPercentile": 8,
+  "pricePerKmPercentile": 7,
   "kmPercentile": 85,
-  "daysListed": 29,
+  "daysListed": 30,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 96,
-        "n": 26,
+        "n": 27,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 92,
+        "pct": 93,
         "ppkm": 6
       }
     },
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 29
+        "n": 30
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 29
+        "n": 30
       }
     }
   ],
@@ -65,11 +65,11 @@
     "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
-    "ageSuffixKey": null,
+    "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 26,
+      "refSize": 27,
       "year": "2013",
       "title": "BMW 520i"
     }

@@ -1,17 +1,17 @@
 {
   "vehicleId": "447ca077-fd68-4ed4-a7f9-e158cfacd128",
-  "computedAt": "2026-12-01T06:39:19.610Z",
+  "computedAt": "2026-12-01T23:26:41.748Z",
   "cohort": {
-    "sameModelCount": 108,
-    "sameYearCount": 25,
+    "sameModelCount": 109,
+    "sameYearCount": 26,
     "refCohort": "model+year",
-    "refSize": 25
+    "refSize": 26
   },
-  "pricePercentile": 56,
+  "pricePercentile": 54,
   "pricePerKm": 6.0154649782350615,
-  "pricePerKmPercentile": 72,
-  "kmPercentile": 40,
-  "daysListed": 223,
+  "pricePerKmPercentile": 69,
+  "kmPercentile": 42,
+  "daysListed": 224,
   "marginPct": 11.058951074528915,
   "marginTier": "low",
   "auctionHeat": "hot",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 44,
-        "n": 25,
+        "pct": 46,
+        "n": 26,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.pricey",
+      "tone": "mid",
+      "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 28,
+        "pct": 31,
         "ppkm": 6
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 60
+        "pct": 58
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 223
+        "n": 224
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 223
+        "n": 224
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": "summary.suffix.marginLow",
     "args": {
-      "refSize": 25,
+      "refSize": 26,
       "year": "2020",
       "title": "Renault Megane"
     }

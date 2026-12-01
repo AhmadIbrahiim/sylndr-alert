@@ -1,17 +1,17 @@
 {
   "vehicleId": "a9d2e278-ba87-4441-9cf1-43111335f3b8",
-  "computedAt": "2026-12-01T06:39:30.208Z",
+  "computedAt": "2026-12-01T23:26:49.399Z",
   "cohort": {
-    "sameModelCount": 16,
+    "sameModelCount": 17,
     "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 16
+    "refSize": 17
   },
-  "pricePercentile": 13,
+  "pricePercentile": 12,
   "pricePerKm": 3.7034694551613154,
-  "pricePerKmPercentile": 13,
-  "kmPercentile": 69,
-  "daysListed": 51,
+  "pricePerKmPercentile": 12,
+  "kmPercentile": 71,
+  "daysListed": 52,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "hot",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 87,
-        "n": 16,
+        "pct": 88,
+        "n": 17,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 87,
+        "pct": 88,
         "ppkm": 4
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 31
+        "pct": 29
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 51
+        "n": 52
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 51
+        "n": 52
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": null,
     "args": {
-      "refSize": 16,
+      "refSize": 17,
       "year": "2013",
       "title": "Hyundai Accent RB"
     }

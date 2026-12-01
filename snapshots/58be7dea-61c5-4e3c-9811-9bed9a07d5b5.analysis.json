@@ -1,17 +1,17 @@
 {
   "vehicleId": "58be7dea-61c5-4e3c-9811-9bed9a07d5b5",
-  "computedAt": "2026-12-01T06:39:26.124Z",
+  "computedAt": "2026-12-01T23:26:46.410Z",
   "cohort": {
-    "sameModelCount": 71,
-    "sameYearCount": 8,
+    "sameModelCount": 72,
+    "sameYearCount": 9,
     "refCohort": "model+year",
-    "refSize": 8
+    "refSize": 9
   },
-  "pricePercentile": 13,
+  "pricePercentile": 22,
   "pricePerKm": 5.873432861322911,
-  "pricePerKmPercentile": 25,
-  "kmPercentile": 63,
-  "daysListed": 13,
+  "pricePerKmPercentile": 22,
+  "kmPercentile": 67,
+  "daysListed": 14,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 87,
-        "n": 8,
+        "pct": 78,
+        "n": 9,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 75,
+        "pct": 78,
         "ppkm": 6
       }
     },
@@ -41,13 +41,24 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 37
+        "pct": 33
       }
     },
     {
       "tone": "neutral",
       "pipKey": "bullet.pip.cold",
       "textKey": "bullet.auctionCold"
+    },
+    {
+      "tone": "neutral",
+      "pipKey": "bullet.pip.daysListed",
+      "pipArgs": {
+        "n": 14
+      },
+      "textKey": "bullet.listedOld",
+      "textArgs": {
+        "n": 14
+      }
     }
   ],
   "summary": {
@@ -58,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 8,
+      "refSize": 9,
       "year": "2017",
       "title": "Kia Sportage"
     }
