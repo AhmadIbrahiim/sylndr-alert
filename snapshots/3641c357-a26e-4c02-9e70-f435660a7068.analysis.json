@@ -1,17 +1,17 @@
 {
   "vehicleId": "3641c357-a26e-4c02-9e70-f435660a7068",
-  "computedAt": "2026-12-01T23:26:43.032Z",
+  "computedAt": "2026-12-02T13:45:38.081Z",
   "cohort": {
-    "sameModelCount": 43,
-    "sameYearCount": 8,
+    "sameModelCount": 44,
+    "sameYearCount": 9,
     "refCohort": "model+year",
-    "refSize": 8
+    "refSize": 9
   },
   "pricePercentile": 0,
   "pricePerKm": 2.64669163545568,
-  "pricePerKmPercentile": 38,
-  "kmPercentile": 38,
-  "daysListed": 111,
+  "pricePerKmPercentile": 44,
+  "kmPercentile": 33,
+  "daysListed": 112,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 8,
+        "n": 9,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 62,
+        "pct": 56,
         "ppkm": 3
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "good",
+      "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 62
+        "pct": 67
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 111
+        "n": 112
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 111
+        "n": 112
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 8,
+      "refSize": 9,
       "year": "2017",
       "title": "Nissan Sentra"
     }

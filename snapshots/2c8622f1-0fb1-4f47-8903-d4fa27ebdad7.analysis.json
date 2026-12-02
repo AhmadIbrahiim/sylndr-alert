@@ -1,17 +1,17 @@
 {
   "vehicleId": "2c8622f1-0fb1-4f47-8903-d4fa27ebdad7",
-  "computedAt": "2026-12-01T23:26:41.550Z",
+  "computedAt": "2026-12-02T13:45:41.823Z",
   "cohort": {
-    "sameModelCount": 49,
+    "sameModelCount": 50,
     "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 49
+    "refSize": 50
   },
   "pricePercentile": 6,
   "pricePerKm": 1.8540448080764584,
   "pricePerKmPercentile": 2,
   "kmPercentile": 92,
-  "daysListed": 13,
+  "daysListed": 14,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 94,
-        "n": 49,
+        "n": 50,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -48,6 +48,17 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.cold",
       "textKey": "bullet.auctionCold"
+    },
+    {
+      "tone": "neutral",
+      "pipKey": "bullet.pip.daysListed",
+      "pipArgs": {
+        "n": 14
+      },
+      "textKey": "bullet.listedOld",
+      "textArgs": {
+        "n": 14
+      }
     }
   ],
   "summary": {
@@ -58,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 49,
+      "refSize": 50,
       "year": "2009",
       "title": "BMW X3"
     }

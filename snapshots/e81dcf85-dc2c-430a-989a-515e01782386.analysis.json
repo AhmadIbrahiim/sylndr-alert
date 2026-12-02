@@ -1,17 +1,17 @@
 {
   "vehicleId": "e81dcf85-dc2c-430a-989a-515e01782386",
-  "computedAt": "2026-12-01T23:26:49.409Z",
+  "computedAt": "2026-12-02T13:45:32.100Z",
   "cohort": {
-    "sameModelCount": 81,
-    "sameYearCount": 5,
+    "sameModelCount": 82,
+    "sameYearCount": 6,
     "refCohort": "model+year",
-    "refSize": 5
+    "refSize": 6
   },
   "pricePercentile": 0,
   "pricePerKm": 21.021800385585053,
-  "pricePerKmPercentile": 40,
-  "kmPercentile": 40,
-  "daysListed": 44,
+  "pricePerKmPercentile": 33,
+  "kmPercentile": 50,
+  "daysListed": 45,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,16 +23,16 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 5,
+        "n": 6,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
+      "tone": "good",
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 60,
+        "pct": 67,
         "ppkm": 21
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 60
+        "pct": 50
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 44
+        "n": 45
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 44
+        "n": 45
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 5,
+      "refSize": 6,
       "year": "2024",
       "title": "Toyota Corolla"
     }
