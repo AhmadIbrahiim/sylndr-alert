@@ -1,29 +1,29 @@
 {
   "vehicleId": "088dd864-2ccc-46b3-a3cc-5bdf04dbb2ed",
-  "computedAt": "2026-12-03T04:33:57.564Z",
+  "computedAt": "2026-12-03T18:00:09.819Z",
   "cohort": {
-    "sameModelCount": 27,
+    "sameModelCount": 28,
     "sameYearCount": 3,
     "refCohort": "model",
-    "refSize": 27
+    "refSize": 28
   },
-  "pricePercentile": 85,
+  "pricePercentile": 86,
   "pricePerKm": 14.622456301872488,
-  "pricePerKmPercentile": 74,
-  "kmPercentile": 22,
-  "daysListed": 46,
+  "pricePerKmPercentile": 75,
+  "kmPercentile": 21,
+  "daysListed": 47,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "fair",
+  "dealTag": "high",
   "bullets": [
     {
       "tone": "hot",
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 15,
-        "n": 27,
+        "pct": 14,
+        "n": 28,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 26,
+        "pct": 25,
         "ppkm": 15
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 78
+        "pct": 79
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 46
+        "n": 47
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 46
+        "n": 47
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.high",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 27,
+      "refSize": 28,
       "year": "2025",
       "title": "Nissan Juke"
     }

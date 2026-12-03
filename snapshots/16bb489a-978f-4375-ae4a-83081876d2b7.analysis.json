@@ -1,17 +1,17 @@
 {
   "vehicleId": "16bb489a-978f-4375-ae4a-83081876d2b7",
-  "computedAt": "2026-12-03T04:33:55.068Z",
+  "computedAt": "2026-12-03T18:00:06.954Z",
   "cohort": {
-    "sameModelCount": 53,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 53
+    "sameModelCount": 56,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
+    "refSize": 4
   },
   "pricePercentile": 25,
   "pricePerKm": 4.6421663442940035,
-  "pricePerKmPercentile": 43,
-  "kmPercentile": 47,
-  "daysListed": 244,
+  "pricePerKmPercentile": 50,
+  "kmPercentile": 25,
+  "daysListed": 245,
   "marginPct": 31.944444444444443,
   "marginTier": "high",
   "auctionHeat": "hot",
@@ -23,8 +23,8 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 75,
-        "n": 53,
-        "kind": "detail.cohort.refSize.kind.model"
+        "n": 4,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 57,
+        "pct": 50,
         "ppkm": 5
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "good",
+      "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 53
+        "pct": 75
       }
     },
     {
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 244
+        "n": 245
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 244
+        "n": 245
       }
     }
   ],
   "summary": {
     "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": "summary.suffix.marginHigh",
     "args": {
-      "refSize": 53,
+      "refSize": 4,
       "year": "2012",
       "title": "Volkswagen Passat"
     }

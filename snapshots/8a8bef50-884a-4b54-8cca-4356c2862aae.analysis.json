@@ -1,17 +1,17 @@
 {
   "vehicleId": "8a8bef50-884a-4b54-8cca-4356c2862aae",
-  "computedAt": "2026-12-03T04:33:57.090Z",
+  "computedAt": "2026-12-03T18:00:09.277Z",
   "cohort": {
-    "sameModelCount": 53,
+    "sameModelCount": 56,
     "sameYearCount": 3,
     "refCohort": "model",
-    "refSize": 53
+    "refSize": 56
   },
-  "pricePercentile": 49,
+  "pricePercentile": 50,
   "pricePerKm": 6.625535665440841,
-  "pricePerKmPercentile": 51,
-  "kmPercentile": 49,
-  "daysListed": 29,
+  "pricePerKmPercentile": 50,
+  "kmPercentile": 48,
+  "daysListed": 30,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 51,
-        "n": 53,
+        "pct": 50,
+        "n": 56,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 49,
+        "pct": 50,
         "ppkm": 7
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 51
+        "pct": 52
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 29
+        "n": 30
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 29
+        "n": 30
       }
     }
   ],
@@ -65,11 +65,11 @@
     "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
-    "ageSuffixKey": null,
+    "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 53,
+      "refSize": 56,
       "year": "2017",
       "title": "Volkswagen Passat"
     }

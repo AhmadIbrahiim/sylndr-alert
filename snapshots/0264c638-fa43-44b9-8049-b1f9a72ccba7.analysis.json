@@ -1,17 +1,17 @@
 {
   "vehicleId": "0264c638-fa43-44b9-8049-b1f9a72ccba7",
-  "computedAt": "2026-12-03T04:34:00.072Z",
+  "computedAt": "2026-12-03T18:00:12.672Z",
   "cohort": {
-    "sameModelCount": 40,
-    "sameYearCount": 14,
+    "sameModelCount": 42,
+    "sameYearCount": 15,
     "refCohort": "model+year",
-    "refSize": 14
+    "refSize": 15
   },
   "pricePercentile": 0,
   "pricePerKm": 7.392197125256674,
-  "pricePerKmPercentile": 15,
-  "kmPercentile": 69,
-  "daysListed": 86,
+  "pricePerKmPercentile": 14,
+  "kmPercentile": 71,
+  "daysListed": 87,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 14,
+        "n": 15,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 85,
+        "pct": 86,
         "ppkm": 7
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 31
+        "pct": 29
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 86
+        "n": 87
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 86
+        "n": 87
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 14,
+      "refSize": 15,
       "year": "2022",
       "title": "MG HS"
     }

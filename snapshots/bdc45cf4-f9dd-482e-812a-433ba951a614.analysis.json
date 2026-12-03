@@ -1,38 +1,38 @@
 {
   "vehicleId": "bdc45cf4-f9dd-482e-812a-433ba951a614",
-  "computedAt": "2026-12-03T04:33:56.844Z",
+  "computedAt": "2026-12-03T18:00:09.000Z",
   "cohort": {
-    "sameModelCount": 72,
-    "sameYearCount": 9,
+    "sameModelCount": 73,
+    "sameYearCount": 10,
     "refCohort": "model+year",
-    "refSize": 9
+    "refSize": 10
   },
-  "pricePercentile": 22,
+  "pricePercentile": 30,
   "pricePerKm": 4.334121355397951,
-  "pricePerKmPercentile": 33,
-  "kmPercentile": 44,
-  "daysListed": 166,
+  "pricePerKmPercentile": 40,
+  "kmPercentile": 50,
+  "daysListed": 167,
   "marginPct": 17.272727272727273,
   "marginTier": "mid",
   "auctionHeat": "cold",
-  "dealTag": "good",
+  "dealTag": "fair",
   "bullets": [
     {
       "tone": "good",
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 78,
-        "n": 9,
+        "pct": 70,
+        "n": 10,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "good",
+      "tone": "mid",
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 67,
+        "pct": 60,
         "ppkm": 4
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 56
+        "pct": 50
       }
     },
     {
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 166
+        "n": 167
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 166
+        "n": 167
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.good",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 9,
+      "refSize": 10,
       "year": "2020",
       "title": "Renault Logan"
     }

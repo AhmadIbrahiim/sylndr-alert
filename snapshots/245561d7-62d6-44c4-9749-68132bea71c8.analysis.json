@@ -1,29 +1,29 @@
 {
   "vehicleId": "245561d7-62d6-44c4-9749-68132bea71c8",
-  "computedAt": "2026-12-03T04:33:59.973Z",
+  "computedAt": "2026-12-03T18:00:12.559Z",
   "cohort": {
-    "sameModelCount": 54,
-    "sameYearCount": 13,
+    "sameModelCount": 55,
+    "sameYearCount": 14,
     "refCohort": "model+year",
-    "refSize": 13
+    "refSize": 14
   },
-  "pricePercentile": 69,
+  "pricePercentile": 71,
   "pricePerKm": 18.161592505854802,
-  "pricePerKmPercentile": 85,
-  "kmPercentile": 15,
-  "daysListed": 208,
+  "pricePerKmPercentile": 86,
+  "kmPercentile": 14,
+  "daysListed": 209,
   "marginPct": 20.954223081882656,
   "marginTier": "mid",
   "auctionHeat": "hot",
   "dealTag": "fair",
   "bullets": [
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.mid",
+      "tone": "hot",
+      "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 31,
-        "n": 13,
+        "pct": 29,
+        "n": 14,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 15,
+        "pct": 14,
         "ppkm": 18
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 85
+        "pct": 86
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 208
+        "n": 209
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 208
+        "n": 209
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": null,
     "args": {
-      "refSize": 13,
+      "refSize": 14,
       "year": "2019",
       "title": "BMW X1"
     }

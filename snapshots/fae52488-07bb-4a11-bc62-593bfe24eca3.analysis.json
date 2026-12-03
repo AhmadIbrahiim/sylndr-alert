@@ -1,17 +1,17 @@
 {
   "vehicleId": "fae52488-07bb-4a11-bc62-593bfe24eca3",
-  "computedAt": "2026-12-03T04:33:53.659Z",
+  "computedAt": "2026-12-03T18:00:05.376Z",
   "cohort": {
-    "sameModelCount": 3,
+    "sameModelCount": 4,
     "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 3
+    "refSize": 4
   },
   "pricePercentile": 0,
   "pricePerKm": 2.3609923011120615,
   "pricePerKmPercentile": 0,
-  "kmPercentile": 67,
-  "daysListed": 198,
+  "kmPercentile": 75,
+  "daysListed": 199,
   "marginPct": 49.85507246376812,
   "marginTier": "high",
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 3,
+        "n": 4,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -37,11 +37,11 @@
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 33
+        "pct": 25
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 198
+        "n": 199
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 198
+        "n": 199
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": "summary.suffix.marginHigh",
     "args": {
-      "refSize": 3,
+      "refSize": 4,
       "year": "2017",
       "title": "Kia Ceed"
     }

@@ -1,17 +1,17 @@
 {
   "vehicleId": "d0933ffd-e7f6-44c4-a57a-5a20ac3ce5b4",
-  "computedAt": "2026-12-03T04:33:59.803Z",
+  "computedAt": "2026-12-03T18:00:12.371Z",
   "cohort": {
-    "sameModelCount": 15,
+    "sameModelCount": 16,
     "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 15
+    "refSize": 16
   },
-  "pricePercentile": 73,
+  "pricePercentile": 75,
   "pricePerKm": 10.442477876106194,
-  "pricePerKmPercentile": 73,
-  "kmPercentile": 20,
-  "daysListed": 172,
+  "pricePerKmPercentile": 69,
+  "kmPercentile": 25,
+  "daysListed": 173,
   "marginPct": 16.779661016949152,
   "marginTier": "mid",
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 27,
-        "n": 15,
+        "pct": 25,
+        "n": 16,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.pricey",
+      "tone": "mid",
+      "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 27,
+        "pct": 31,
         "ppkm": 10
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 80
+        "pct": 75
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 172
+        "n": 173
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 172
+        "n": 173
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 15,
+      "refSize": 16,
       "year": "2024",
       "title": "BYD F3"
     }

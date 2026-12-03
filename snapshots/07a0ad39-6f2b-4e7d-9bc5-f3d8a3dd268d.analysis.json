@@ -1,17 +1,17 @@
 {
   "vehicleId": "07a0ad39-6f2b-4e7d-9bc5-f3d8a3dd268d",
-  "computedAt": "2026-12-03T04:33:56.847Z",
+  "computedAt": "2026-12-03T18:00:09.003Z",
   "cohort": {
-    "sameModelCount": 51,
-    "sameYearCount": 9,
+    "sameModelCount": 53,
+    "sameYearCount": 11,
     "refCohort": "model+year",
-    "refSize": 9
+    "refSize": 11
   },
-  "pricePercentile": 22,
+  "pricePercentile": 27,
   "pricePerKm": 16.438356164383563,
-  "pricePerKmPercentile": 44,
-  "kmPercentile": 33,
-  "daysListed": 80,
+  "pricePerKmPercentile": 45,
+  "kmPercentile": 36,
+  "daysListed": 81,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 78,
-        "n": 9,
+        "pct": 73,
+        "n": 11,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 56,
+        "pct": 55,
         "ppkm": 16
       }
     },
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.lowKm",
+      "tone": "mid",
+      "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 67
+        "pct": 64
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 80
+        "n": 81
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 80
+        "n": 81
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 9,
+      "refSize": 11,
       "year": "2021",
       "title": "Skoda KODIAQ"
     }

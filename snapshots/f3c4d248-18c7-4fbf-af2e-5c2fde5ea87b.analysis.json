@@ -1,21 +1,21 @@
 {
   "vehicleId": "f3c4d248-18c7-4fbf-af2e-5c2fde5ea87b",
-  "computedAt": "2026-12-03T04:33:58.117Z",
+  "computedAt": "2026-12-03T18:00:10.450Z",
   "cohort": {
-    "sameModelCount": 140,
-    "sameYearCount": 20,
+    "sameModelCount": 141,
+    "sameYearCount": 21,
     "refCohort": "model+year",
-    "refSize": 20
+    "refSize": 21
   },
   "pricePercentile": 90,
   "pricePerKm": 114.6067415730337,
-  "pricePerKmPercentile": 70,
-  "kmPercentile": 25,
-  "daysListed": 214,
+  "pricePerKmPercentile": 71,
+  "kmPercentile": 24,
+  "daysListed": 215,
   "marginPct": 8.986928104575163,
   "marginTier": "low",
   "auctionHeat": "hot",
-  "dealTag": "fair",
+  "dealTag": "high",
   "bullets": [
     {
       "tone": "hot",
@@ -23,16 +23,16 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 10,
-        "n": 20,
+        "n": 21,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 30,
+        "pct": 29,
         "ppkm": 115
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 75
+        "pct": 76
       }
     },
     {
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 214
+        "n": 215
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 214
+        "n": 215
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.high",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": "summary.suffix.marginLow",
     "args": {
-      "refSize": 20,
+      "refSize": 21,
       "year": "2022",
       "title": "Mercedes-Benz C180"
     }

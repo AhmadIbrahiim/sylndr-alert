@@ -1,29 +1,29 @@
 {
   "vehicleId": "2367cac9-1b63-42c6-a65f-2dbb0462ae60",
-  "computedAt": "2026-12-03T04:34:00.904Z",
+  "computedAt": "2026-12-03T18:00:13.658Z",
   "cohort": {
-    "sameModelCount": 40,
-    "sameYearCount": 17,
+    "sameModelCount": 42,
+    "sameYearCount": 18,
     "refCohort": "model+year",
-    "refSize": 17
+    "refSize": 18
   },
-  "pricePercentile": 82,
+  "pricePercentile": 83,
   "pricePerKm": 12.903225806451612,
-  "pricePerKmPercentile": 76,
-  "kmPercentile": 18,
-  "daysListed": 118,
+  "pricePerKmPercentile": 78,
+  "kmPercentile": 22,
+  "daysListed": 119,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "fair",
+  "dealTag": "high",
   "bullets": [
     {
       "tone": "hot",
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 18,
-        "n": 17,
+        "pct": 17,
+        "n": 18,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 24,
+        "pct": 22,
         "ppkm": 13
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 82
+        "pct": 78
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 118
+        "n": 119
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 118
+        "n": 119
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.high",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 17,
+      "refSize": 18,
       "year": "2021",
       "title": "MG HS"
     }

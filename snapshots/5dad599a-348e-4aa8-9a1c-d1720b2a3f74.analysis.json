@@ -1,17 +1,17 @@
 {
   "vehicleId": "5dad599a-348e-4aa8-9a1c-d1720b2a3f74",
-  "computedAt": "2026-12-03T04:33:58.900Z",
+  "computedAt": "2026-12-03T18:00:11.343Z",
   "cohort": {
-    "sameModelCount": 84,
-    "sameYearCount": 10,
+    "sameModelCount": 85,
+    "sameYearCount": 11,
     "refCohort": "model+year",
-    "refSize": 10
+    "refSize": 11
   },
   "pricePercentile": 0,
   "pricePerKm": 114.28571428571429,
-  "pricePerKmPercentile": 70,
-  "kmPercentile": 10,
-  "daysListed": 131,
+  "pricePerKmPercentile": 73,
+  "kmPercentile": 9,
+  "daysListed": 132,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,16 +23,16 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 10,
+        "n": 11,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 30,
+        "pct": 27,
         "ppkm": 114
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 90
+        "pct": 91
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 131
+        "n": 132
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 131
+        "n": 132
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 10,
+      "refSize": 11,
       "year": "2026",
       "title": "Nissan Sunny"
     }
