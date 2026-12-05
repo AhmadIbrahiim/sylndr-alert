@@ -1,17 +1,17 @@
 {
   "vehicleId": "791d3746-50c9-4a87-93b0-8cc12755ec6e",
-  "computedAt": "2026-12-04T23:06:14.411Z",
+  "computedAt": "2026-12-05T13:59:16.723Z",
   "cohort": {
-    "sameModelCount": 90,
+    "sameModelCount": 91,
     "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 90
+    "refSize": 91
   },
   "pricePercentile": 2,
   "pricePerKm": 1.8183176016390834,
   "pricePerKmPercentile": 0,
   "kmPercentile": 98,
-  "daysListed": 13,
+  "daysListed": 14,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 98,
-        "n": 90,
+        "n": 91,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -48,6 +48,17 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.cold",
       "textKey": "bullet.auctionCold"
+    },
+    {
+      "tone": "neutral",
+      "pipKey": "bullet.pip.daysListed",
+      "pipArgs": {
+        "n": 14
+      },
+      "textKey": "bullet.listedOld",
+      "textArgs": {
+        "n": 14
+      }
     }
   ],
   "summary": {
@@ -58,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 90,
+      "refSize": 91,
       "year": "2014",
       "title": "Peugeot 3008"
     }
