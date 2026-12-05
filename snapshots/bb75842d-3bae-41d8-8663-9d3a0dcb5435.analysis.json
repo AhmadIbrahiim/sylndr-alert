@@ -1,38 +1,38 @@
 {
   "vehicleId": "bb75842d-3bae-41d8-8663-9d3a0dcb5435",
-  "computedAt": "2026-12-05T13:59:17.423Z",
+  "computedAt": "2026-12-05T21:49:22.073Z",
   "cohort": {
-    "sameModelCount": 30,
-    "sameYearCount": 10,
+    "sameModelCount": 31,
+    "sameYearCount": 11,
     "refCohort": "model+year",
-    "refSize": 10
+    "refSize": 11
   },
-  "pricePercentile": 10,
+  "pricePercentile": 18,
   "pricePerKm": 8.47084708470847,
-  "pricePerKmPercentile": 70,
-  "kmPercentile": 20,
-  "daysListed": 121,
+  "pricePerKmPercentile": 73,
+  "kmPercentile": 18,
+  "daysListed": 122,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "good",
+  "dealTag": "fair",
   "bullets": [
     {
       "tone": "good",
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 90,
-        "n": 10,
+        "pct": 82,
+        "n": 11,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 30,
+        "pct": 27,
         "ppkm": 8
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 80
+        "pct": 82
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 121
+        "n": 122
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 121
+        "n": 122
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.good",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 10,
+      "refSize": 11,
       "year": "2021",
       "title": "MG ZS"
     }
