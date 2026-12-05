@@ -1,13 +1,13 @@
 {
   "vehicleId": "6296e63a-5937-4c7b-8d8c-8bcf43f63f62",
-  "computedAt": "2026-12-05T21:49:23.133Z",
+  "computedAt": "2026-12-05T22:40:30.301Z",
   "cohort": {
-    "sameModelCount": 42,
-    "sameYearCount": 15,
+    "sameModelCount": 43,
+    "sameYearCount": 16,
     "refCohort": "model+year",
-    "refSize": 15
+    "refSize": 16
   },
-  "pricePercentile": 33,
+  "pricePercentile": 38,
   "pricePerKm": null,
   "pricePerKmPercentile": null,
   "kmPercentile": null,
@@ -15,15 +15,15 @@
   "marginPct": 15.52511415525114,
   "marginTier": "mid",
   "auctionHeat": "hot",
-  "dealTag": "good",
+  "dealTag": "fair",
   "bullets": [
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.deal",
+      "tone": "mid",
+      "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 67,
-        "n": 15,
+        "pct": 62,
+        "n": 16,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -53,14 +53,14 @@
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.good",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": null,
     "args": {
-      "refSize": 15,
+      "refSize": 16,
       "year": "2022",
       "title": "MG HS"
     }

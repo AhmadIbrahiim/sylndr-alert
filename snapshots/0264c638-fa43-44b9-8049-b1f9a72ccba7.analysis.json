@@ -1,16 +1,16 @@
 {
   "vehicleId": "0264c638-fa43-44b9-8049-b1f9a72ccba7",
-  "computedAt": "2026-12-05T21:49:27.635Z",
+  "computedAt": "2026-12-05T22:40:36.765Z",
   "cohort": {
-    "sameModelCount": 42,
-    "sameYearCount": 15,
+    "sameModelCount": 43,
+    "sameYearCount": 16,
     "refCohort": "model+year",
-    "refSize": 15
+    "refSize": 16
   },
   "pricePercentile": 0,
   "pricePerKm": 7.392197125256674,
-  "pricePerKmPercentile": 14,
-  "kmPercentile": 71,
+  "pricePerKmPercentile": 20,
+  "kmPercentile": 67,
   "daysListed": 89,
   "marginPct": null,
   "marginTier": null,
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 15,
+        "n": 16,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 86,
+        "pct": 80,
         "ppkm": 7
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.highKm",
+      "tone": "mid",
+      "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 29
+        "pct": 33
       }
     },
     {
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 15,
+      "refSize": 16,
       "year": "2022",
       "title": "MG HS"
     }
