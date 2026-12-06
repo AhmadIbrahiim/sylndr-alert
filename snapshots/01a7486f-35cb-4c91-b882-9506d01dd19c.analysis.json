@@ -1,17 +1,17 @@
 {
   "vehicleId": "01a7486f-35cb-4c91-b882-9506d01dd19c",
-  "computedAt": "2026-12-06T14:09:52.242Z",
+  "computedAt": "2026-12-06T21:52:17.069Z",
   "cohort": {
-    "sameModelCount": 42,
-    "sameYearCount": 6,
+    "sameModelCount": 43,
+    "sameYearCount": 7,
     "refCohort": "model+year",
-    "refSize": 6
+    "refSize": 7
   },
   "pricePercentile": 0,
   "pricePerKm": 9.404900144912236,
-  "pricePerKmPercentile": 17,
-  "kmPercentile": 67,
-  "daysListed": 66,
+  "pricePerKmPercentile": 14,
+  "kmPercentile": 71,
+  "daysListed": 67,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 6,
+        "n": 7,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,16 +32,16 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 83,
+        "pct": 86,
         "ppkm": 9
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 33
+        "pct": 29
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 66
+        "n": 67
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 66
+        "n": 67
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 6,
+      "refSize": 7,
       "year": "2022",
       "title": "Citroen C5 Aircross"
     }

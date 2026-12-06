@@ -1,8 +1,8 @@
 {
   "vehicleId": "9c0be499-c067-4643-af96-fc1d51f06959",
-  "computedAt": "2026-12-06T14:09:47.958Z",
+  "computedAt": "2026-12-06T21:52:13.513Z",
   "cohort": {
-    "sameModelCount": 74,
+    "sameModelCount": 75,
     "sameYearCount": 10,
     "refCohort": "model+year",
     "refSize": 10
@@ -11,7 +11,7 @@
   "pricePerKm": 0.8293229921039107,
   "pricePerKmPercentile": 0,
   "kmPercentile": 90,
-  "daysListed": 29,
+  "daysListed": 30,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 29
+        "n": 30
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 29
+        "n": 30
       }
     }
   ],
@@ -65,7 +65,7 @@
     "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
-    "ageSuffixKey": null,
+    "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {

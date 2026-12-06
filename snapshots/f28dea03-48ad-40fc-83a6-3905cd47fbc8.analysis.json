@@ -1,30 +1,30 @@
 {
   "vehicleId": "f28dea03-48ad-40fc-83a6-3905cd47fbc8",
-  "computedAt": "2026-12-06T14:09:47.347Z",
+  "computedAt": "2026-12-06T21:52:12.909Z",
   "cohort": {
-    "sameModelCount": 74,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 74
+    "sameModelCount": 75,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
+    "refSize": 4
   },
-  "pricePercentile": 4,
+  "pricePercentile": 50,
   "pricePerKm": 1.5727391874180865,
-  "pricePerKmPercentile": 14,
-  "kmPercentile": 69,
+  "pricePerKmPercentile": 25,
+  "kmPercentile": 50,
   "daysListed": 92,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "good",
+  "dealTag": "fair",
   "bullets": [
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.deal",
+      "tone": "mid",
+      "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 96,
-        "n": 74,
-        "kind": "detail.cohort.refSize.kind.model"
+        "pct": 50,
+        "n": 4,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 86,
+        "pct": 75,
         "ppkm": 2
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 31
+        "pct": 50
       }
     },
     {
@@ -62,14 +62,14 @@
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.good",
+    "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 74,
+      "refSize": 4,
       "year": "2010",
       "title": "Renault Logan"
     }

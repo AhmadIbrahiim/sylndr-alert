@@ -1,17 +1,17 @@
 {
   "vehicleId": "490b90a0-9aac-4daa-997d-449916edc91f",
-  "computedAt": "2026-12-06T14:09:51.952Z",
+  "computedAt": "2026-12-06T21:52:16.808Z",
   "cohort": {
-    "sameModelCount": 81,
-    "sameYearCount": 32,
+    "sameModelCount": 82,
+    "sameYearCount": 33,
     "refCohort": "model+year",
-    "refSize": 32
+    "refSize": 33
   },
-  "pricePercentile": 72,
+  "pricePercentile": 73,
   "pricePerKm": 7.159712538882334,
-  "pricePerKmPercentile": 72,
-  "kmPercentile": 28,
-  "daysListed": 65,
+  "pricePerKmPercentile": 70,
+  "kmPercentile": 30,
+  "daysListed": 66,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 28,
-        "n": 32,
+        "pct": 27,
+        "n": 33,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.pricey",
+      "tone": "mid",
+      "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 28,
+        "pct": 30,
         "ppkm": 7
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 72
+        "pct": 70
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 65
+        "n": 66
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 65
+        "n": 66
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 32,
+      "refSize": 33,
       "year": "2021",
       "title": "Fiat Tipo"
     }
