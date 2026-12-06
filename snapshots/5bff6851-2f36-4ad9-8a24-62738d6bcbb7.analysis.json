@@ -1,6 +1,6 @@
 {
   "vehicleId": "5bff6851-2f36-4ad9-8a24-62738d6bcbb7",
-  "computedAt": "2026-12-05T22:40:34.554Z",
+  "computedAt": "2026-12-06T14:09:53.827Z",
   "cohort": {
     "sameModelCount": 32,
     "sameYearCount": 4,
@@ -11,7 +11,7 @@
   "pricePerKm": 15.273827335054174,
   "pricePerKmPercentile": 0,
   "kmPercentile": 75,
-  "daysListed": 13,
+  "daysListed": 14,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -48,6 +48,17 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.cold",
       "textKey": "bullet.auctionCold"
+    },
+    {
+      "tone": "neutral",
+      "pipKey": "bullet.pip.daysListed",
+      "pipArgs": {
+        "n": 14
+      },
+      "textKey": "bullet.listedOld",
+      "textArgs": {
+        "n": 14
+      }
     }
   ],
   "summary": {
