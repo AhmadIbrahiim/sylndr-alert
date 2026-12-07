@@ -1,17 +1,17 @@
 {
   "vehicleId": "0c8eae92-7b4f-4225-b9aa-70797953d8a6",
-  "computedAt": "2026-12-06T22:44:10.081Z",
+  "computedAt": "2026-12-07T16:38:35.115Z",
   "cohort": {
-    "sameModelCount": 91,
-    "sameYearCount": 36,
+    "sameModelCount": 92,
+    "sameYearCount": 37,
     "refCohort": "model+year",
-    "refSize": 36
+    "refSize": 37
   },
-  "pricePercentile": 28,
+  "pricePercentile": 27,
   "pricePerKm": 12.526352416235135,
-  "pricePerKmPercentile": 64,
-  "kmPercentile": 33,
-  "daysListed": 29,
+  "pricePerKmPercentile": 65,
+  "kmPercentile": 32,
+  "daysListed": 30,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 72,
-        "n": 36,
+        "pct": 73,
+        "n": 37,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 36,
+        "pct": 35,
         "ppkm": 13
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 67
+        "pct": 68
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 29
+        "n": 30
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 29
+        "n": 30
       }
     }
   ],
@@ -65,11 +65,11 @@
     "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
-    "ageSuffixKey": null,
+    "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 36,
+      "refSize": 37,
       "year": "2021",
       "title": "Peugeot 3008"
     }

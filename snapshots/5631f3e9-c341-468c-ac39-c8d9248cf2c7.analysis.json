@@ -1,17 +1,17 @@
 {
   "vehicleId": "5631f3e9-c341-468c-ac39-c8d9248cf2c7",
-  "computedAt": "2026-12-06T22:44:12.004Z",
+  "computedAt": "2026-12-07T16:38:36.676Z",
   "cohort": {
-    "sameModelCount": 6,
+    "sameModelCount": 7,
     "sameYearCount": 3,
     "refCohort": "model",
-    "refSize": 6
+    "refSize": 7
   },
-  "pricePercentile": 50,
+  "pricePercentile": 43,
   "pricePerKm": 21.02102102102102,
-  "pricePerKmPercentile": 67,
-  "kmPercentile": 17,
-  "daysListed": 140,
+  "pricePerKmPercentile": 57,
+  "kmPercentile": 29,
+  "daysListed": 141,
   "marginPct": 5,
   "marginTier": "low",
   "auctionHeat": "cold",
@@ -22,8 +22,8 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 50,
-        "n": 6,
+        "pct": 57,
+        "n": 7,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 33,
+        "pct": 43,
         "ppkm": 21
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 83
+        "pct": 71
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 140
+        "n": 141
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 140
+        "n": 141
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": "summary.suffix.marginLow",
     "args": {
-      "refSize": 6,
+      "refSize": 7,
       "year": "2020",
       "title": "Audi A6"
     }

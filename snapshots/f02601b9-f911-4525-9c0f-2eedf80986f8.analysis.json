@@ -1,38 +1,38 @@
 {
   "vehicleId": "f02601b9-f911-4525-9c0f-2eedf80986f8",
-  "computedAt": "2026-12-06T22:44:12.246Z",
+  "computedAt": "2026-12-07T16:38:40.785Z",
   "cohort": {
-    "sameModelCount": 84,
-    "sameYearCount": 6,
+    "sameModelCount": 85,
+    "sameYearCount": 7,
     "refCohort": "model+year",
-    "refSize": 6
+    "refSize": 7
   },
-  "pricePercentile": 33,
+  "pricePercentile": 43,
   "pricePerKm": 7.243318662957445,
-  "pricePerKmPercentile": 67,
-  "kmPercentile": 17,
-  "daysListed": 70,
+  "pricePerKmPercentile": 71,
+  "kmPercentile": 14,
+  "daysListed": 71,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
   "dealTag": "fair",
   "bullets": [
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.deal",
+      "tone": "mid",
+      "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 67,
-        "n": 6,
+        "pct": 57,
+        "n": 7,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 33,
+        "pct": 29,
         "ppkm": 7
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 83
+        "pct": 86
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 70
+        "n": 71
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 70
+        "n": 71
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 6,
+      "refSize": 7,
       "year": "2015",
       "title": "Toyota Corolla"
     }

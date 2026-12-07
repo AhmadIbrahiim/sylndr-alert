@@ -1,47 +1,47 @@
 {
   "vehicleId": "cf9e1774-3e23-49ee-902e-3c3a85a840a2",
-  "computedAt": "2026-12-06T22:44:07.733Z",
+  "computedAt": "2026-12-07T16:38:35.622Z",
   "cohort": {
-    "sameModelCount": 86,
-    "sameYearCount": 3,
-    "refCohort": "model",
-    "refSize": 86
+    "sameModelCount": 87,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
+    "refSize": 4
   },
-  "pricePercentile": 77,
+  "pricePercentile": 0,
   "pricePerKm": 10.039630118890356,
-  "pricePerKmPercentile": 69,
-  "kmPercentile": 31,
-  "daysListed": 118,
+  "pricePerKmPercentile": 0,
+  "kmPercentile": 75,
+  "daysListed": 119,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "fair",
+  "dealTag": "good",
   "bullets": [
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.high",
+      "tone": "good",
+      "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 23,
-        "n": 86,
-        "kind": "detail.cohort.refSize.kind.model"
-      }
-    },
-    {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
-      "textKey": "bullet.ppkmBetter",
-      "textArgs": {
-        "pct": 31,
-        "ppkm": 10
+        "pct": 100,
+        "n": 4,
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
       "tone": "good",
-      "pipKey": "bullet.pip.lowKm",
+      "pipKey": "bullet.pip.value",
+      "textKey": "bullet.ppkmBetter",
+      "textArgs": {
+        "pct": 100,
+        "ppkm": 10
+      }
+    },
+    {
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 69
+        "pct": 25
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 118
+        "n": 119
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 118
+        "n": 119
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 86,
+      "refSize": 4,
       "year": "2024",
       "title": "Nissan Sunny"
     }

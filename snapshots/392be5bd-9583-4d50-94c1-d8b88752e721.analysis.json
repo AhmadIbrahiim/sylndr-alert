@@ -1,29 +1,29 @@
 {
   "vehicleId": "392be5bd-9583-4d50-94c1-d8b88752e721",
-  "computedAt": "2026-12-06T22:44:09.674Z",
+  "computedAt": "2026-12-07T16:38:36.691Z",
   "cohort": {
-    "sameModelCount": 28,
-    "sameYearCount": 4,
+    "sameModelCount": 29,
+    "sameYearCount": 5,
     "refCohort": "model+year",
-    "refSize": 4
+    "refSize": 5
   },
-  "pricePercentile": 25,
+  "pricePercentile": 40,
   "pricePerKm": 2.4130303639654134,
   "pricePerKmPercentile": 0,
-  "kmPercentile": 75,
-  "daysListed": 97,
+  "kmPercentile": 80,
+  "daysListed": 98,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
   "dealTag": "good",
   "bullets": [
     {
-      "tone": "good",
-      "pipKey": "bullet.pip.deal",
+      "tone": "mid",
+      "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 75,
-        "n": 4,
+        "pct": 60,
+        "n": 5,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 25
+        "pct": 20
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 97
+        "n": 98
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 97
+        "n": 98
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 4,
+      "refSize": 5,
       "year": "2013",
       "title": "Nissan Juke"
     }

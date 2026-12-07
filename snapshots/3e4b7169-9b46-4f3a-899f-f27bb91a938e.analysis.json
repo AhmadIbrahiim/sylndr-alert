@@ -1,29 +1,29 @@
 {
   "vehicleId": "3e4b7169-9b46-4f3a-899f-f27bb91a938e",
-  "computedAt": "2026-12-06T22:44:13.655Z",
+  "computedAt": "2026-12-07T16:38:40.787Z",
   "cohort": {
-    "sameModelCount": 27,
+    "sameModelCount": 28,
     "sameYearCount": 3,
     "refCohort": "model",
-    "refSize": 27
+    "refSize": 28
   },
-  "pricePercentile": 81,
+  "pricePercentile": 82,
   "pricePerKm": 4.475033738191633,
-  "pricePerKmPercentile": 78,
-  "kmPercentile": 30,
-  "daysListed": 95,
+  "pricePerKmPercentile": 79,
+  "kmPercentile": 32,
+  "daysListed": 96,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
-  "dealTag": "fair",
+  "dealTag": "high",
   "bullets": [
     {
       "tone": "hot",
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 19,
-        "n": 27,
+        "pct": 18,
+        "n": 28,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 22,
+        "pct": 21,
         "ppkm": 4
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 70
+        "pct": 68
       }
     },
     {
@@ -53,23 +53,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 95
+        "n": 96
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 95
+        "n": 96
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.high",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.model",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 27,
+      "refSize": 28,
       "year": "2017",
       "title": "Kia Cerato"
     }
