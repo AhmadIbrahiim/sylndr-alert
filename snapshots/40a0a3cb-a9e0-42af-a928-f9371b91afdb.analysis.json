@@ -1,17 +1,17 @@
 {
   "vehicleId": "40a0a3cb-a9e0-42af-a928-f9371b91afdb",
-  "computedAt": "2026-12-09T01:46:26.603Z",
+  "computedAt": "2026-12-09T18:40:45.705Z",
   "cohort": {
-    "sameModelCount": 42,
-    "sameYearCount": 10,
+    "sameModelCount": 43,
+    "sameYearCount": 11,
     "refCohort": "model+year",
-    "refSize": 10
+    "refSize": 11
   },
-  "pricePercentile": 80,
+  "pricePercentile": 82,
   "pricePerKm": 16.191709844559586,
-  "pricePerKmPercentile": 70,
-  "kmPercentile": 30,
-  "daysListed": 126,
+  "pricePerKmPercentile": 73,
+  "kmPercentile": 27,
+  "daysListed": 127,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 20,
-        "n": 10,
+        "pct": 18,
+        "n": 11,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 30,
+        "pct": 27,
         "ppkm": 16
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 70
+        "pct": 73
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 126
+        "n": 127
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 126
+        "n": 127
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 10,
+      "refSize": 11,
       "year": "2021",
       "title": "Jeep Renegade"
     }

@@ -1,17 +1,17 @@
 {
   "vehicleId": "74568fd5-a503-4711-baed-f0cf0cfa920c",
-  "computedAt": "2026-12-09T01:46:29.129Z",
+  "computedAt": "2026-12-09T18:40:47.174Z",
   "cohort": {
-    "sameModelCount": 119,
-    "sameYearCount": 19,
+    "sameModelCount": 120,
+    "sameYearCount": 20,
     "refCohort": "model+year",
-    "refSize": 19
+    "refSize": 20
   },
-  "pricePercentile": 53,
+  "pricePercentile": 50,
   "pricePerKm": 4.551724137931035,
-  "pricePerKmPercentile": 74,
-  "kmPercentile": 26,
-  "daysListed": 82,
+  "pricePerKmPercentile": 70,
+  "kmPercentile": 30,
+  "daysListed": 83,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 47,
-        "n": 19,
+        "pct": 50,
+        "n": 20,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
-      "tone": "hot",
-      "pipKey": "bullet.pip.pricey",
+      "tone": "mid",
+      "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 26,
+        "pct": 30,
         "ppkm": 5
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 74
+        "pct": 70
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 82
+        "n": 83
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 82
+        "n": 83
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 19,
+      "refSize": 20,
       "year": "2017",
       "title": "Opel Astra"
     }

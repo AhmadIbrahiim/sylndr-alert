@@ -1,17 +1,17 @@
 {
   "vehicleId": "38fabf76-234e-4477-9725-a2465ecb3bd4",
-  "computedAt": "2026-12-09T01:46:36.467Z",
+  "computedAt": "2026-12-09T18:40:43.557Z",
   "cohort": {
-    "sameModelCount": 4,
+    "sameModelCount": 5,
     "sameYearCount": 1,
     "refCohort": "model",
-    "refSize": 4
+    "refSize": 5
   },
-  "pricePercentile": 75,
+  "pricePercentile": 80,
   "pricePerKm": 1.8738366597404112,
-  "pricePerKmPercentile": 25,
-  "kmPercentile": 50,
-  "daysListed": 44,
+  "pricePerKmPercentile": 40,
+  "kmPercentile": 40,
+  "daysListed": 45,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 25,
-        "n": 4,
+        "pct": 20,
+        "n": 5,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
     {
-      "tone": "good",
+      "tone": "mid",
       "pipKey": "bullet.pip.value",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 75,
+        "pct": 60,
         "ppkm": 2
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.km",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 50
+        "pct": 60
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 44
+        "n": 45
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 44
+        "n": 45
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 4,
+      "refSize": 5,
       "year": "2008",
       "title": "Peugeot 307"
     }

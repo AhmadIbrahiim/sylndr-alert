@@ -1,29 +1,29 @@
 {
   "vehicleId": "f643729b-4918-45c0-8e05-81db7540bf51",
-  "computedAt": "2026-12-09T01:46:31.655Z",
+  "computedAt": "2026-12-09T18:40:45.784Z",
   "cohort": {
-    "sameModelCount": 67,
-    "sameYearCount": 10,
+    "sameModelCount": 69,
+    "sameYearCount": 11,
     "refCohort": "model+year",
-    "refSize": 10
+    "refSize": 11
   },
-  "pricePercentile": 70,
+  "pricePercentile": 73,
   "pricePerKm": 11.750154607297464,
-  "pricePerKmPercentile": 90,
+  "pricePerKmPercentile": 91,
   "kmPercentile": 0,
-  "daysListed": 178,
+  "daysListed": 179,
   "marginPct": 20.842105263157894,
   "marginTier": "mid",
   "auctionHeat": "cold",
-  "dealTag": "fair",
+  "dealTag": "high",
   "bullets": [
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.mid",
+      "tone": "hot",
+      "pipKey": "bullet.pip.high",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 30,
-        "n": 10,
+        "pct": 27,
+        "n": 11,
         "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
@@ -32,7 +32,7 @@
       "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 10,
+        "pct": 9,
         "ppkm": 12
       }
     },
@@ -61,23 +61,23 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 178
+        "n": 179
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 178
+        "n": 179
       }
     }
   ],
   "summary": {
-    "verdictKey": "summary.verdict.fair",
+    "verdictKey": "summary.verdict.high",
     "cohortLineKey": "summary.cohortLine.yes",
     "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 10,
+      "refSize": 11,
       "year": "2020",
       "title": "Renault Kadjar"
     }

@@ -1,17 +1,17 @@
 {
   "vehicleId": "a53a0abc-565a-4822-9e95-1dfaa6e8ca60",
-  "computedAt": "2026-12-09T01:46:28.334Z",
+  "computedAt": "2026-12-09T18:40:43.819Z",
   "cohort": {
-    "sameModelCount": 142,
-    "sameYearCount": 1,
+    "sameModelCount": 147,
+    "sameYearCount": 2,
     "refCohort": "model",
-    "refSize": 142
+    "refSize": 147
   },
-  "pricePercentile": 65,
+  "pricePercentile": 66,
   "pricePerKm": 46.04051565377532,
-  "pricePerKmPercentile": 70,
-  "kmPercentile": 26,
-  "daysListed": 176,
+  "pricePerKmPercentile": 71,
+  "kmPercentile": 25,
+  "daysListed": 177,
   "marginPct": 8.4,
   "marginTier": "low",
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 35,
-        "n": 142,
+        "pct": 34,
+        "n": 147,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 30,
+        "pct": 29,
         "ppkm": 46
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 74
+        "pct": 75
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 176
+        "n": 177
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 176
+        "n": 177
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": "summary.suffix.marginLow",
     "args": {
-      "refSize": 142,
+      "refSize": 147,
       "year": "2021",
       "title": "Mercedes-Benz C180"
     }

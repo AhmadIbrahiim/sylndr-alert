@@ -1,17 +1,17 @@
 {
   "vehicleId": "4b10c39e-dae7-406b-8049-b5cefe1b86f1",
-  "computedAt": "2026-12-09T01:46:33.781Z",
+  "computedAt": "2026-12-09T18:40:45.898Z",
   "cohort": {
-    "sameModelCount": 13,
+    "sameModelCount": 14,
     "sameYearCount": 1,
     "refCohort": "model",
-    "refSize": 13
+    "refSize": 14
   },
-  "pricePercentile": 46,
+  "pricePercentile": 50,
   "pricePerKm": 19.938912645082468,
-  "pricePerKmPercentile": 69,
-  "kmPercentile": 23,
-  "daysListed": 223,
+  "pricePerKmPercentile": 71,
+  "kmPercentile": 21,
+  "daysListed": 224,
   "marginPct": 48.03921568627451,
   "marginTier": "high",
   "auctionHeat": "cold",
@@ -22,17 +22,17 @@
       "pipKey": "bullet.pip.mid",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 54,
-        "n": 13,
+        "pct": 50,
+        "n": 14,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.value",
+      "tone": "hot",
+      "pipKey": "bullet.pip.pricey",
       "textKey": "bullet.ppkmBetter",
       "textArgs": {
-        "pct": 31,
+        "pct": 29,
         "ppkm": 20
       }
     },
@@ -41,7 +41,7 @@
       "pipKey": "bullet.pip.lowKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 77
+        "pct": 79
       }
     },
     {
@@ -61,11 +61,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 223
+        "n": 224
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 223
+        "n": 224
       }
     }
   ],
@@ -77,7 +77,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": "summary.suffix.marginHigh",
     "args": {
-      "refSize": 13,
+      "refSize": 14,
       "year": "2019",
       "title": "Audi A3"
     }

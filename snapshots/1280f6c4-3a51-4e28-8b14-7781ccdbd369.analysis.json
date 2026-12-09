@@ -1,17 +1,17 @@
 {
   "vehicleId": "1280f6c4-3a51-4e28-8b14-7781ccdbd369",
-  "computedAt": "2026-12-09T01:46:32.193Z",
+  "computedAt": "2026-12-09T18:40:45.374Z",
   "cohort": {
-    "sameModelCount": 3,
+    "sameModelCount": 4,
     "sameYearCount": 1,
     "refCohort": "model",
-    "refSize": 3
+    "refSize": 4
   },
   "pricePercentile": 0,
   "pricePerKm": 3.224474024330122,
   "pricePerKmPercentile": 0,
-  "kmPercentile": 67,
-  "daysListed": 34,
+  "kmPercentile": 75,
+  "daysListed": 35,
   "marginPct": null,
   "marginTier": null,
   "auctionHeat": "cold",
@@ -23,7 +23,7 @@
       "textKey": "bullet.priceCheaper",
       "textArgs": {
         "pct": 100,
-        "n": 3,
+        "n": 4,
         "kind": "detail.cohort.refSize.kind.model"
       }
     },
@@ -37,11 +37,11 @@
       }
     },
     {
-      "tone": "mid",
-      "pipKey": "bullet.pip.km",
+      "tone": "hot",
+      "pipKey": "bullet.pip.highKm",
       "textKey": "bullet.kmLower",
       "textArgs": {
-        "pct": 33
+        "pct": 25
       }
     },
     {
@@ -53,11 +53,11 @@
       "tone": "neutral",
       "pipKey": "bullet.pip.daysListed",
       "pipArgs": {
-        "n": 34
+        "n": 35
       },
       "textKey": "bullet.listedOld",
       "textArgs": {
-        "n": 34
+        "n": 35
       }
     }
   ],
@@ -69,7 +69,7 @@
     "heatSuffixKey": null,
     "marginSuffixKey": null,
     "args": {
-      "refSize": 3,
+      "refSize": 4,
       "year": "2013",
       "title": "Volvo S80"
     }
