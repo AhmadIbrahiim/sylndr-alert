@@ -1,13 +1,13 @@
 {
   "vehicleId": "8c5bca06-b376-4eeb-bc79-c2b82740e317",
-  "computedAt": "2026-12-10T20:32:58.247Z",
+  "computedAt": "2026-12-11T07:59:55.735Z",
   "cohort": {
-    "sameModelCount": 4,
-    "sameYearCount": 3,
-    "refCohort": "model",
+    "sameModelCount": 5,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
     "refSize": 4
   },
-  "pricePercentile": 25,
+  "pricePercentile": 0,
   "pricePerKm": 6.36168691922802,
   "pricePerKmPercentile": 25,
   "kmPercentile": 50,
@@ -22,9 +22,9 @@
       "pipKey": "bullet.pip.deal",
       "textKey": "bullet.priceCheaper",
       "textArgs": {
-        "pct": 75,
+        "pct": 100,
         "n": 4,
-        "kind": "detail.cohort.refSize.kind.model"
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
@@ -72,7 +72,7 @@
   "summary": {
     "verdictKey": "summary.verdict.good",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageOld",
     "heatSuffixKey": "summary.suffix.heatHot",
     "marginSuffixKey": "summary.suffix.marginLow",

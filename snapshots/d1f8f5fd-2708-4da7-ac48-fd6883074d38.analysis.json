@@ -1,10 +1,10 @@
 {
   "vehicleId": "d1f8f5fd-2708-4da7-ac48-fd6883074d38",
-  "computedAt": "2026-12-10T20:32:55.302Z",
+  "computedAt": "2026-12-11T07:59:59.236Z",
   "cohort": {
-    "sameModelCount": 4,
-    "sameYearCount": 3,
-    "refCohort": "model",
+    "sameModelCount": 5,
+    "sameYearCount": 4,
+    "refCohort": "model+year",
     "refSize": 4
   },
   "pricePercentile": 75,
@@ -24,7 +24,7 @@
       "textArgs": {
         "pct": 25,
         "n": 4,
-        "kind": "detail.cohort.refSize.kind.model"
+        "kind": "detail.cohort.refSize.kind.modelYear"
       }
     },
     {
@@ -58,7 +58,7 @@
   "summary": {
     "verdictKey": "summary.verdict.fair",
     "cohortLineKey": "summary.cohortLine.yes",
-    "cohortKindKey": "detail.cohort.refSize.kind.model",
+    "cohortKindKey": "detail.cohort.refSize.kind.modelYear",
     "ageSuffixKey": "summary.suffix.ageFresh",
     "heatSuffixKey": null,
     "marginSuffixKey": null,
